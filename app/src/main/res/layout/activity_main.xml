@@ -6,12 +6,28 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".MainActivity">
-
+    <LinearLayout
+        android:id="@+id/layout"
+        android:background="@color/white"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical" />
+    <Switch
+        android:id="@+id/switcher"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Переключатель скрытия текста"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/textView"
+        app:layout_constraintStart_toStartOf="@id/textView"
+        app:layout_constraintTop_toTopOf="parent"
+        android:layout_marginBottom="200dp"
+        tools:ignore="UseSwitchCompatOrMaterialXml" />
     <TextView
         android:id="@+id/textView"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="ПРИВЕТ, БРАТ! Это мое первое приложение! 🚀"
+        android:text="САЛЮТ"
         android:textSize="24sp"
         android:textStyle="bold"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -20,18 +36,73 @@
         app:layout_constraintTop_toTopOf="parent" />
 
 
-    <Button
-        android:id="@+id/button"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Нажми меня!"
-        android:textSize="18sp"
+    <EditText
+        android:id="@+id/editTextInput"
+        android:inputType="text"
+        android:layout_width="300sp"
+        android:layout_height="48dp"
+        android:textSize="24sp"
+        android:background="@color/cardview_light_background"
         app:layout_constraintTop_toBottomOf="@+id/textView"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="32dp" />
+        app:layout_constraintEnd_toEndOf="parent" />
 
     <Button
+        android:id="@+id/buttonChangeText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Изменить текст"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@+id/editTextInput"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp" />
+
+    <Button
+        android:id="@+id/buttonChangeColorText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Изменить цвет текста"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@+id/buttonChangeText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp" />
+
+    <Button
+        android:id="@+id/buttonChangeSizeText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Изменить размер текста"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@+id/buttonChangeColorText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp" />
+
+    <Button
+        android:id="@+id/buttonChangeColorBackground"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Изменить изменить цвет фона"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@+id/buttonChangeSizeText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="10dp" />
+
+    <Button
+        android:id="@+id/buttonResetValues"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Восстановить изначальные значения"
+        android:textSize="18sp"
+        app:layout_constraintTop_toBottomOf="@+id/buttonChangeColorBackground"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="0dp" />
+
+    <!--<Button
         android:id="@+id/button1"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -40,7 +111,7 @@
         app:layout_constraintTop_toBottomOf="@+id/textView"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        android:layout_marginTop="96dp" />
+        android:layout_marginTop="96dp" />-->
 
 
 </androidx.constraintlayout.widget.ConstraintLayout>
